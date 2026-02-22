@@ -25,11 +25,34 @@ public class linkedlist {
     }
     return head;
   }
+  // public static void main(String[] args) {
+  //   int[] arr = {2,34,56,78};
+  //   Node y = new Node(arr[2]);
+  //   System.out.println(y.data);
+  //   Node head = convertArr2LL(arr);
+  //   System.out.println(head.data);
+  // }
+
+
+  //length of linkedlist
+  private static int lengthOfLL(Node head){
+    int cnt = 0;
+    Node temp = head;
+    while(temp!= null){
+      temp = temp.next;
+      cnt++;
+    }
+    return cnt;
+  }
+  //how to travese
   public static void main(String[] args) {
-    int[] arr = {2,34,56,78};
-    Node y = new Node(arr[2]);
-    System.out.println(y.data);
+    int[] arr = {3,4,5,6};
     Node head = convertArr2LL(arr);
-    System.out.println(head.data);
+    System.out.println(lengthOfLL(head));
+    Node temp = head;
+    while(temp != null){
+      System.out.print(temp.data + " ");
+      temp = temp.next;
+    }
   }
 }
