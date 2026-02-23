@@ -48,9 +48,40 @@ public class insertionAndDeletion {
         System.out.println("null");
     }
 
+    private static Node removeTail(Node head){
+         if(head == null || head.next == null) return null;
+         Node temp = head;
+         while(temp.next.next != null){
+          temp = temp.next;
+         }
+         temp.next = null;
+         return head;
+    }
+
+    private static Node removeAnyNode(Node head, int k){
+      if(head == null) return head;
+      if(k == 1){
+        Node temp = head;
+        return head;
+      }
+      int cnt = 0;
+      Node temp = head;
+      Node prev = null;
+      while(temp != null){
+        cnt++;
+        if(cnt == k){
+          prev.next = prev.next.next;
+          break;
+        }
+        prev = temp;
+        temp = temp.next;
+      }
+      return head;
+    }
+
     public static void main(String[] args) {
 
-        int[] arr = {3, 4, 5, 6};
+        int[] arr = {2,6,7,8,9,3,4,5,6};
 
         Node head = convertArr2LL(arr);
 
@@ -58,8 +89,12 @@ public class insertionAndDeletion {
         printLL(head);
 
         head = removeHead(head);
-
+        head = removeAnyNode(head, 4);
+        printLL(head);
         System.out.println("After Removing Head:");
+        printLL(head);
+
+        head = removeTail(head);
         printLL(head);
     }
 }
