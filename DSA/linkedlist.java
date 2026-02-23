@@ -44,11 +44,21 @@ public class linkedlist {
     }
     return cnt;
   }
+
+  // remove head of LL
+  private static Node removesHead(Node head){
+    if(head == null) return head;
+    Node temp = head;
+    head = head.next;
+    return head;
+  }
   //how to travese
   public static void main(String[] args) {
     int[] arr = {3,4,5,6};
     Node head = convertArr2LL(arr);
     System.out.println(lengthOfLL(head));
+    head = removesHead(head);
+    System.out.println(head);
     Node temp = head;
     while(temp != null){
       System.out.print(temp.data + " ");

@@ -6,6 +6,13 @@ class outer{
     System.out.println("in show");
   }
 }
+
+// use both inner and abstract class
+abstract class outer1{
+  public abstract void show2(){
+    
+  }
+}
 public class innerClass {
   public static void main(String[] args) {
     outer obj = new outer(){
