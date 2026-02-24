@@ -9,9 +9,7 @@ class outer{
 
 // use both inner and abstract class
 abstract class outer1{
-  public abstract void show2(){
-    
-  }
+  public abstract void show2(); //if want to implement the abstract class only once then use anonymous inner class
 }
 public class innerClass {
   public static void main(String[] args) {
@@ -20,6 +18,13 @@ public class innerClass {
         System.out.println("in new show");
       }
     };
+
+    outer1 obj1 = new outer1(){
+        public void show2(){
+          System.out.println("i m in show2");
+        }
+    };
     obj.show();
+    obj1.show2();
   }
 }
