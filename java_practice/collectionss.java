@@ -1,7 +1,9 @@
 package java_practice;
 import java.util.ArrayList;
 import java.util.Collection;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 public class collectionss {
     public static void main(String[] args) {
     //   Collection<Integer> nums = new ArrayList<Integer>();
@@ -12,12 +14,22 @@ public class collectionss {
     //   for(int n : nums){
     //   System.out.println(n);
 
-    List<Integer> nums = new ArrayList<Integer>();
-      nums.add(8);
-      nums.add(9);
-      nums.add(2);
-      nums.add(6);
-      System.out.println(nums.get(2));
-      System.out.println(nums.indexOf(9));
+    // List<Integer> nums = new ArrayList<Integer>();
+    //   nums.add(8);
+    //   nums.add(9);
+    //   nums.add(2);
+    //   nums.add(6);
+    //   System.out.println(nums.get(2));
+    //   System.out.println(nums.indexOf(9));
+
+    //  
+    Set<Integer> nums = new HashSet<Integer>(); //will not give sorted values
+      nums.add(88);
+      nums.add(93);
+      nums.add(22);
+      nums.add(62);
+      for(int n : nums){
+       System.out.println(n);
+      }
       }
 }
