@@ -2,6 +2,7 @@ package java_practice;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.HashSet;
+import java.util.Iterator;
 import java.util.List;
 import java.util.Set;
 import java.util.TreeSet;
@@ -24,13 +25,16 @@ public class collectionss {
     //   System.out.println(nums.indexOf(9));
 
     //  
-    Set<Integer> nums = new TreeSet<Integer>(); //will give sorted values
+    // 
+    
+    Collection<Integer> nums = new TreeSet<Integer>(); //will give sorted values
       nums.add(88);
       nums.add(93);
       nums.add(22);
       nums.add(62);
-      for(int n : nums){
-       System.out.println(n);
+      Iterator<Integer> values = nums.iterator();
+      while (values.hasNext()) {
+        System.out.println(values.next());
       }
       }
 }
