@@ -4,6 +4,7 @@ import java.util.Collection;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
+import java.util.TreeSet;
 public class collectionss {
     public static void main(String[] args) {
     //   Collection<Integer> nums = new ArrayList<Integer>();
@@ -23,7 +24,7 @@ public class collectionss {
     //   System.out.println(nums.indexOf(9));
 
     //  
-    Set<Integer> nums = new HashSet<Integer>(); //will not give sorted values
+    Set<Integer> nums = new TreeSet<Integer>(); //will give sorted values
       nums.add(88);
       nums.add(93);
       nums.add(22);
