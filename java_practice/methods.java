@@ -3,6 +3,7 @@ package java_practice;
 import java.util.Arrays;
 import java.util.List;
 import java.util.function.Consumer;
+import java.util.function.Predicate;
 import java.util.stream.Stream;
 
 public class methods {
@@ -26,8 +27,14 @@ public class methods {
         // System.out.println(nums);
         // System.out.println(sum);
 
-
+       
+        Predicate<Integer> p = n-> n%2 == 0;
         Stream<Integer> s1 = nums.stream(); //stream provide so many methods to work with
         s1.forEach(n -> System.out.println(n));
+        int result = nums.stream()
+                          .filter(n -> n%2 == 0)
+                          .map(n -> n*2)
+                          .reduce(0, (c,e) -> c+e);
+                          System.out.println(result);
       }
 }
