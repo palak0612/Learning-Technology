@@ -2,6 +2,7 @@ package java_practice;
 
 import java.util.Arrays;
 import java.util.List;
+import java.util.function.Consumer;
 
 public class methods {
       public static void main(String[] args) {
@@ -13,8 +14,15 @@ public class methods {
         //     sum = sum + n;
         //   }
         // }
-        nums.forEach(n -> System.out.println(n));
-        System.out.println(nums);
+
+        Consumer<Integer> con = new Consumer<Integer>() {
+          public void accept(Integer n){
+               System.out.println(n);
+          }
+        };
+        nums.forEach(con);
+        // nums.forEach(n -> System.out.println(n));
+        // System.out.println(nums);
         // System.out.println(sum);
       }
 }
