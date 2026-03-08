@@ -3,6 +3,7 @@ package java_practice;
 import java.util.Arrays;
 import java.util.List;
 import java.util.function.Consumer;
+import java.util.stream.Stream;
 
 public class methods {
       public static void main(String[] args) {
@@ -15,14 +16,18 @@ public class methods {
         //   }
         // }
 
-        Consumer<Integer> con = new Consumer<Integer>() {
-          public void accept(Integer n){
-               System.out.println(n);
-          }
-        };
-        nums.forEach(con);
+        // Consumer<Integer> con = new Consumer<Integer>() {
+        //   public void accept(Integer n){
+        //        System.out.println(n);
+        //   }
+        // };
+        // nums.forEach(con);
         // nums.forEach(n -> System.out.println(n));
         // System.out.println(nums);
         // System.out.println(sum);
+
+
+        Stream<Integer> s1 = nums.stream(); //stream provide so many methods to work with
+        s1.forEach(n -> System.out.println(n));
       }
 }
